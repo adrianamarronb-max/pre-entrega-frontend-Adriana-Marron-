@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+  background-color: #d2f9f3;
+  color: #222;
+}
+
+header {
+  text-align: center;
+  padding: 30px 20px;
+  background: #bef9f9
+}
+
+header img {
+  width: 100px;
+  height: auto;
+}
+
+header h1 {
+  margin: 10px 0;
+}
+
+nav {
+  background-color: #222;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav li {
+  padding: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+
+main {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+section {
+  padding: 35px 0;
+}
+
+.inicio {
+  text-align: center;
+}
+
+.inicio video {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin-top: 20px;
+}
+
+.productos > div {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.productos div div {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 30%;
+  min-width: 220px;
+}
+
+.productos span {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: 700;
+  color: #8a4b08;
+}
+
+.resenas > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.resenas div div {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 20px;
+}
+
+.contacto {
+  background-color: white;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #bbb;
+  font-family: "Open Sans", sans-serif;
+}
+
+button {
+  width: 150px;
+  padding: 10px;
+  border: none;
+  background-color: #222;
+  color: white;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #222;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .productos > div {
+    flex-direction: column;
+  }
+
+  .productos div div {
+    width: 100%;
+  }
+
+  .resenas > div {
+    grid-template-columns: 1fr;
+  }
+
+  .contacto {
+    padding: 20px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
