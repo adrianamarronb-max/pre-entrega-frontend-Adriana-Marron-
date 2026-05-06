@@ -28,6 +28,4 @@ El formulario tiene campos para nombre, correo electronico y mensaje.
 
 ## Links de entrega
 
-Repositorio de GitHub:
-
-Sitio publicado:
+Repositorio de GitHub: https://github.com/adrianamarronb-max/pre-entrega-frontend-Adriana-Marron-.git
